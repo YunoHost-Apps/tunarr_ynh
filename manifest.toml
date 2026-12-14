@@ -7,7 +7,7 @@ name = "Tunarr"
 description.en = "Create live TV channels from media"
 description.fr = "Créer des chaînes de télévision en direct à partir de médias"
 
-version = "2026.11.3~ynh2"
+version = "2026.12.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -43,10 +43,10 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/chrisbenincasa/tunarr/releases/download/v2026.11.3/tunarr-v2026.11.3-linux-x64.tar.gz"
-    amd64.sha256 = "aade2181c6bc72af4758ef4849a02a76be0ac4262f7ecc69e339bd0b8ac757c7"
-    arm64.url = "https://github.com/chrisbenincasa/tunarr/releases/download/v2026.11.3/tunarr-v2026.11.3-linux-arm64.tar.gz"
-    arm64.sha256 = "374a5dd83cab13e54de2c6a59361bee29fd2662f213579c97c72fd57c6dca8c0"
+    amd64.url = "https://github.com/chrisbenincasa/tunarr/releases/download/v2026.12.0/tunarr-v2026.12.0-linux-x64.tar.gz"
+    amd64.sha256 = "5e57ed9dc9205e3d4a5b932a40bc338a5c065fcff575f189e2dd043a53115949"
+    arm64.url = "https://github.com/chrisbenincasa/tunarr/releases/download/v2026.12.0/tunarr-v2026.12.0-linux-arm64.tar.gz"
+    arm64.sha256 = "0815f372a78e689cba71c0e1135aec893965dd1f2fefadad8d3d8cbe771d38ca"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = ".*\\-linux-x64"
